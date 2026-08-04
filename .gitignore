@@ -1,3 +1,5 @@
 node_modules/
 .browser-profile/
 transcript/
+.DS_Store
+.vscode/
